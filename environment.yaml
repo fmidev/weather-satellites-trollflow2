@@ -24,6 +24,7 @@ dependencies:
   - locket
   - netcdf4
   - netifaces
+  - numba
   - numcodecs
   - numpy
   - paramiko
