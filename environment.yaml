@@ -61,4 +61,5 @@ dependencies:
   - trollimage=1.29.0
   - trollsift=1.0.2
   - universal_pathlib
+  - zarr
   - zeromq
