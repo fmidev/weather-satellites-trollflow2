@@ -19,10 +19,15 @@ RUN mkdir /opt/conda && \
     micromamba install -c conda-forge --no-deps dask && \
     micromamba install -y -f /tmp/environment.yaml && \
     rm /tmp/environment.yaml && \
+    pip install git+https://github.com/pnuu/pyresample.git@feature-gradient-coords-cache && \
+    pip install --no-dependencies git+https://github.com/pytroll/satpy.git@50c13cde8b35a526a7b47ded10331877ea17daf0 && \
+    pip install --no-dependencies pytroll-schedule==0.7.5 && \
+    pip install --no-dependencies trollflow2==0.19.0 && \
+    pip install --no-dependencies git+https://github.com/fmidev/fmi_trollflow2_plugins.git@v2026-03-12 && \
     pip install --no-dependencies trollmoves==0.19.0 && \
     pip cache purge && \
     # Remove git with all its dependencies
-    micromamba remove -y git && \
+    micromamba remove -y git gxx gcc cython && \
     # Remove pip, leave dependencies intact
     micromamba remove --force -y pip && \
     # Clean all mamba caches, inluding packages

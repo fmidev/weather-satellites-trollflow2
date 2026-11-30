@@ -1,12 +1,13 @@
 channels:
   - conda-forge
 dependencies:
-  - aiohttp>=3.13.2
+  - aiohttp>=3.14.5
   - asciitree
   - botocore
   - cloudpickle
   - configobj
   - cryptography>=46.0.3
+  - cython
   - dask
   - dask-expr
   - dask-image
@@ -16,8 +17,10 @@ dependencies:
   - fasteners
   - fsspec
   - gdal=3.12.3
+  - gcc
   - git
-  - h5netcdf<1.7.0
+  - gxx
+  - h5netcdf
   - h5py
   - hdf5plugin
   - jinja2>=3.1.6
@@ -31,15 +34,16 @@ dependencies:
   - partd
   - pip>=26.2.2
   - pip:
-    - git+https://github.com/fmidev/fmi_trollflow2_plugins.git@v2026-03-12
+    # - git+https://github.com/fmidev/fmi_trollflow2_plugins.git@v2026-03-12
     - posttroll==1.16.0
-    - pyorbital==1.13.0
-    - pytroll-schedule==0.7.5
-    - trollflow2==0.19.0
+    - pyorbital==1.14.0
+    # - pytroll-schedule==0.7.5
+    # - trollflow2==0.19.0
+  - pooch
   - psycopg
   - pykdtree=1.4.3
   - pyogrio
-  - pyresample=1.35.0
+  #- pyresample=1.35.0
   - pyspectral=0.14.4
   - python=3.14
   - python-geotiepoints
@@ -48,12 +52,13 @@ dependencies:
   - rasterio=1.5.0
   - requests>=2.32.5
   - rioxarray
-  - s3fs>=2026.4.0
-  - satpy=0.58.0
+  - s3fs>=2026.9.0
+  #- satpy=0.58.0
   - scipy
   - scp
   - shapely
   - toolz
-  - trollimage=1.28.0
-  - trollsift=1.0.1
+  - trollimage=1.29.0
+  - trollsift=1.0.2
+  - universal_pathlib
   - zeromq
